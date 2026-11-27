@@ -1,2 +1,58 @@
 /* Pie de página: estructura de tres columnas basada en el ejemplo del curso. */
-.footer{background:#16362a;color:#e7efdc;padding:45px 0}.footer-container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:32px;width:min(1120px,90%);margin:auto}.footer-brand,.footer-links{flex:1;min-width:180px}.footer .logo{color:#fff}.footer .logo span{color:#dce99c}.footer h4{margin:0 0 12px;color:#dce99c}.footer-links a{display:block;text-decoration:none;margin:6px 0}.footer-links a:hover{text-decoration:underline}.footer small{color:#c3d0bd}@media(max-width:520px){.footer-container{flex-direction:column;gap:25px}}
+
+/* Pie de página general */
+.footer {
+  background:#16362a;
+  color:#e7efdc;
+  padding:45px 0
+}
+
+/* Contenedor del pie de página */
+.footer-container {
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:32px;
+  width:min(1120px,90%);
+  margin:auto
+}
+
+.footer-brand,.footer-links {
+  flex:1;
+  min-width:180px
+}
+
+.footer .logo {
+  color:#fff
+}
+
+.footer .logo span {
+  color:#dce99c
+}
+
+.footer h4 {
+  margin:0 0 12px;
+  color:#dce99c
+}
+
+.footer-links a {
+  display:block;
+  text-decoration:none;
+  margin:6px 0
+}
+
+.footer-links a:hover {
+  text-decoration:underline
+}
+
+.footer small {
+  color:#c3d0bd
+}
+
+/* Diseño adaptable a pantallas pequeñas */
+@media(max-width:520px) {
+  .footer-container {
+    flex-direction:column;
+    gap:25px
+  }
+}
