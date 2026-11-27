@@ -1,23 +1,181 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-<meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EcoBite | Cada bocado cuenta</title>
 <link rel="stylesheet" href="css/estilos.css">
 <link rel="stylesheet" href="css/footer.css">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <script src="js/menu.js" defer></script>
-</head>
-<body>
-<header class="header"><div class="nav-wrap"><a class="logo" href="index.html">eco<span>bite.</span></a><button class="hamburguesa" aria-controls="menu" aria-expanded="false" type="button">☰ <span>Menú</span></button><nav id="menu" aria-label="Menú principal"><a href="#inicio">Inicio</a><a href="#proposito">Propósito</a><a href="#acciones">Acciones</a><a href="#video">Video</a><a href="guia.html" target="_self">Guía</a><a class="boton" href="#participa">Participa</a></nav></div></header>
-<main>
-<section class="hero" id="inicio"><div class="contenedor hero-grid"><div><p class="etiqueta">INICIATIVA DE IMPACTO SOCIAL</p><h1>Menos desperdicio.<br><em>Más oportunidades.</em></h1><p>La comida merece un mejor destino. EcoBite propone una cultura de aprovechamiento y solidaridad, conectando la idea de rescatar alimentos aptos para el consumo con quienes los necesitan.</p><a class="boton" href="#participa">Sé parte del cambio</a> <a class="enlace" href="#proposito">Conoce el problema →</a></div><figure class="hero-foto"><img src="https://images.pexels.com/photos/37624651/pexels-photo-37624651/free-photo-of-colorful-display-of-fresh-vegetables-at-market.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260" alt="Verduras frescas en un mercado de Pacasmayo, Perú" width="660" height="500"></figure></div></section>
-<section class="cifras"><div class="contenedor cifras-grid"><div><strong>1.050 millones</strong><p>de toneladas de desperdicios alimentarios en 2022</p></div><div><strong>19%</strong><p>de los alimentos disponibles para consumidores</p></div><div><strong>60%</strong><p>del desperdicio generado en hogares</p></div></div><p class="fuente">Datos mundiales, incluidos restos no comestibles. <a href="https://www.unep.org/resources/publication/food-waste-index-report-2024" target="_blank" rel="noopener noreferrer">Fuente: PNUMA, informe 2024 ↗</a></p></section>
-<section class="contenedor seccion" id="proposito"><p class="etiqueta">01 / NUESTRO PROPÓSITO</p><h2>¿Qué problema queremos resolver?</h2><div class="tarjetas"><article><span class="numero">01</span><h3>El problema</h3><p>Se desperdician alimentos en hogares, comercios y restaurantes. Queremos impulsar decisiones que eviten desechar comida aprovechable.</p></article><article><span class="numero">02</span><h3>La propuesta</h3><p>Promover el consumo responsable y la donación segura de excedentes a organizaciones comunitarias.</p></article><article><span class="numero">03</span><h3>A quién ayuda</h3><p>A personas que desean reducir sus desperdicios, negocios interesados en donar y comunidades que podrían recibir apoyo alimentario.</p></article></div></section>
-<section class="fondo" id="acciones"><div class="contenedor seccion acciones-grid"><figure><img src="https://images.pexels.com/photos/6996144/pexels-photo-6996144.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Mujer preparando alimentos en la cocina de su casa" width="660" height="440" style="width:100%;aspect-ratio:3/2;object-fit:cover"></figure><div><p class="etiqueta">02 / PEQUEÑAS ACCIONES</p><h2>El cambio empieza en tu mesa.</h2><ul class="acciones"><li><strong>Planifica tus compras.</strong> Revisa lo que tienes antes de comprar.</li><li><strong>Conserva correctamente.</strong> Sigue las indicaciones de almacenamiento.</li><li><strong>Comparte de forma segura.</strong> Coordina excedentes aptos con organizaciones receptoras.</li></ul><a class="enlace" href="guia.html" target="_self">Explora nuestra guía →</a></div></div></section>
-<section class="contenedor seccion video" id="video"><p class="etiqueta">03 / APRENDE Y COMPARTE</p><h2>¿Por qué importa lo que desperdiciamos?</h2><p>Conoce cómo el Banco de Alimentos de ADRA Perú rescata alimentos aptos para el consumo y los distribuye a comedores populares, ollas comunes y organizaciones sociales.</p><div class="video-marco"><iframe src="https://www.youtube-nocookie.com/embed/Pt50Ym6S-Zw" title="Del desperdicio a la esperanza: Banco de Alimentos de ADRA Perú" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div><a class="enlace" href="https://www.youtube.com/watch?v=Pt50Ym6S-Zw" target="_blank" rel="noopener noreferrer">Ver video en YouTube ↗</a></section>
-<section class="fondo" id="participa"><div class="contenedor seccion formulario-grid"><div><p class="etiqueta">04 / SÚMATE</p><h2>Un bocado puede ser el comienzo.</h2><p>Cuéntanos cómo te gustaría participar en EcoBite. Este formulario es una demostración académica: no envía ni almacena tus datos.</p></div><form id="registro"><h3>Quiero participar</h3><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" required placeholder="Tu nombre"><label for="correo">Correo electrónico</label><input id="correo" name="correo" type="email" required placeholder="nombre@correo.com"><label for="tipo">¿Cómo quieres ayudar?</label><select id="tipo" name="tipo" required><option value="">Selecciona una opción</option><option>Reducir desperdicios en casa</option><option>Donar excedentes de un negocio</option><option>Participar como voluntario</option></select><fieldset><legend>Soy</legend><label class="opcion"><input type="radio" name="perfil" value="persona" required> Persona particular</label><label class="opcion"><input type="radio" name="perfil" value="negocio"> Negocio u organización</label></fieldset><fieldset><legend>Me interesa</legend><label class="opcion"><input type="checkbox" name="interes" value="consejos"> Consejos de aprovechamiento</label><label class="opcion"><input type="checkbox" name="interes" value="donacion"> Donación responsable</label></fieldset><label class="opcion"><input type="checkbox" required> He leído la <a href="privacidad.html" target="_self">política de privacidad</a>.</label><button class="boton" type="submit">Registrar mi interés</button><p id="mensaje" role="status"></p></form></div></section>
-</main>
-<footer class="footer"><div class="footer-container"><div class="footer-brand"><a class="logo" href="index.html">eco<span>bite.</span></a><p>Cada bocado cuenta.</p><small>© 2026 EcoBite · Proyecto académico.</small></div><nav class="footer-links" aria-label="Menú vertical"><h4>Explora</h4><a href="#inicio">Inicio</a><a href="#proposito">Propósito</a><a href="#acciones">Acciones</a><a href="#participa">Participa</a></nav><div class="footer-links"><h4>Información legal</h4><a href="privacidad.html" target="_self">Política de privacidad</a><a href="https://cdn.www.gob.pe/uploads/document/file/272360/Ley%20N%C2%BA%2029733.pdf.pdf?v=1618338779" target="_blank" rel="noopener noreferrer">Ley N.º 29733 (PDF) ↗</a><a href="https://www.fao.org/platform-food-loss-waste/es" target="_blank" rel="noopener noreferrer">Recursos FAO ↗</a></div></div></footer>
-</body></html>
+  </head>
+  <body>
+
+    <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+    <header class="header">
+      <div class="nav-wrap">
+        <a class="logo" href="index.html">eco<span>bite.</span></a>
+        <button class="hamburguesa" aria-controls="menu" aria-expanded="false" type="button">☰ <span>Menú</span></button>
+        <nav id="menu" aria-label="Menú principal">
+          <a href="#inicio">Inicio</a>
+          <a href="#proposito">Propósito</a>
+          <a href="#acciones">Acciones</a>
+          <a href="#video">Video</a>
+          <a href="guia.html" target="_self">Guía</a>
+          <a class="boton" href="#participa">Participa</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+
+      <!-- PORTADA -->
+      <section class="hero" id="inicio">
+        <div class="contenedor hero-grid">
+          <div>
+            <p class="etiqueta">INICIATIVA DE IMPACTO SOCIAL</p>
+            <h1>Menos desperdicio.<br><em>Más oportunidades.</em></h1>
+            <p>La comida merece un mejor destino. EcoBite propone una cultura de aprovechamiento y solidaridad, conectando la idea de rescatar alimentos aptos para el consumo con quienes los necesitan.</p>
+            <a class="boton" href="#participa">Sé parte del cambio</a> <a class="enlace" href="#proposito">Conoce el problema →</a>
+          </div>
+          <figure class="hero-foto">
+            <img src="https://images.pexels.com/photos/37624651/pexels-photo-37624651/free-photo-of-colorful-display-of-fresh-vegetables-at-market.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260" alt="Verduras frescas en un mercado de Pacasmayo, Perú" width="660" height="500">
+          </figure>
+        </div>
+      </section>
+
+      <!-- ESTADÍSTICAS -->
+      <section class="cifras">
+        <div class="contenedor cifras-grid">
+          <div>
+            <strong>1.050 millones</strong>
+            <p>de toneladas de desperdicios alimentarios en 2022</p>
+          </div>
+          <div>
+            <strong>19%</strong>
+            <p>de los alimentos disponibles para consumidores</p>
+          </div>
+          <div>
+            <strong>60%</strong>
+            <p>del desperdicio generado en hogares</p>
+          </div>
+        </div>
+        <p class="fuente">Datos mundiales, incluidos restos no comestibles. <a href="https://www.unep.org/resources/publication/food-waste-index-report-2024" target="_blank" rel="noopener noreferrer">Fuente: PNUMA, informe 2024 ↗</a></p>
+      </section>
+
+      <!-- PROPÓSITO DEL PROYECTO -->
+      <section class="contenedor seccion" id="proposito">
+        <p class="etiqueta">01 / NUESTRO PROPÓSITO</p>
+        <h2>¿Qué problema queremos resolver?</h2>
+        <div class="tarjetas">
+          <article>
+            <span class="numero">01</span>
+            <h3>El problema</h3>
+            <p>Se desperdician alimentos en hogares, comercios y restaurantes. Queremos impulsar decisiones que eviten desechar comida aprovechable.</p>
+          </article>
+          <article>
+            <span class="numero">02</span>
+            <h3>La propuesta</h3>
+            <p>Promover el consumo responsable y la donación segura de excedentes a organizaciones comunitarias.</p>
+          </article>
+          <article>
+            <span class="numero">03</span>
+            <h3>A quién ayuda</h3>
+            <p>A personas que desean reducir sus desperdicios, negocios interesados en donar y comunidades que podrían recibir apoyo alimentario.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- PEQUEÑAS ACCIONES -->
+      <section class="fondo" id="acciones">
+        <div class="contenedor seccion acciones-grid">
+          <figure>
+            <img src="https://images.pexels.com/photos/6996144/pexels-photo-6996144.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Mujer preparando alimentos en la cocina de su casa" width="660" height="440" style="width:100%;aspect-ratio:3/2;object-fit:cover">
+          </figure>
+          <div>
+            <p class="etiqueta">02 / PEQUEÑAS ACCIONES</p>
+            <h2>El cambio empieza en tu mesa.</h2>
+            <ul class="acciones">
+              <li><strong>Planifica tus compras.</strong> Revisa lo que tienes antes de comprar.</li>
+              <li><strong>Conserva correctamente.</strong> Sigue las indicaciones de almacenamiento.</li>
+              <li><strong>Comparte de forma segura.</strong> Coordina excedentes aptos con organizaciones receptoras.</li>
+            </ul>
+            <a class="enlace" href="guia.html" target="_self">Explora nuestra guía →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN DE VIDEO -->
+      <section class="contenedor seccion video" id="video">
+        <p class="etiqueta">03 / APRENDE Y COMPARTE</p>
+        <h2>¿Por qué importa lo que desperdiciamos?</h2>
+        <p>Conoce cómo el Banco de Alimentos de ADRA Perú rescata alimentos aptos para el consumo y los distribuye a comedores populares, ollas comunes y organizaciones sociales.</p>
+        <div class="video-marco">
+          <iframe src="https://www.youtube-nocookie.com/embed/Pt50Ym6S-Zw" title="Del desperdicio a la esperanza: Banco de Alimentos de ADRA Perú" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <a class="enlace" href="https://www.youtube.com/watch?v=Pt50Ym6S-Zw" target="_blank" rel="noopener noreferrer">Ver video en YouTube ↗</a>
+      </section>
+
+      <!-- FORMULARIO DE PARTICIPACIÓN -->
+      <section class="fondo" id="participa">
+        <div class="contenedor seccion formulario-grid">
+          <div>
+            <p class="etiqueta">04 / SÚMATE</p>
+            <h2>Un bocado puede ser el comienzo.</h2>
+            <p>Cuéntanos cómo te gustaría participar en EcoBite. Este formulario es una demostración académica: no envía ni almacena tus datos.</p>
+          </div>
+          <form id="registro">
+            <h3>Quiero participar</h3>
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" required placeholder="nombre@correo.com">
+            <label for="tipo">¿Cómo quieres ayudar?</label>
+            <select id="tipo" name="tipo" required><option value="">Selecciona una opción</option><option>Reducir desperdicios en casa</option><option>Donar excedentes de un negocio</option><option>Participar como voluntario</option></select>
+            <fieldset>
+              <legend>Soy</legend>
+              <label class="opcion">
+              <input type="radio" name="perfil" value="persona" required> Persona particular</label>
+              <label class="opcion">
+              <input type="radio" name="perfil" value="negocio"> Negocio u organización</label>
+            </fieldset>
+            <fieldset>
+              <legend>Me interesa</legend>
+              <label class="opcion">
+              <input type="checkbox" name="interes" value="consejos"> Consejos de aprovechamiento</label>
+              <label class="opcion">
+              <input type="checkbox" name="interes" value="donacion"> Donación responsable</label>
+            </fieldset>
+            <label class="opcion">
+            <input type="checkbox" required> He leído la <a href="privacidad.html" target="_self">política de privacidad</a>.</label>
+            <button class="boton" type="submit">Registrar mi interés</button>
+            <p id="mensaje" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">eco<span>bite.</span></a>
+          <p>Cada bocado cuenta.</p>
+          <small>© 2026 EcoBite · Proyecto académico.</small>
+        </div>
+        <nav class="footer-links" aria-label="Menú vertical">
+          <h4>Explora</h4>
+          <a href="#inicio">Inicio</a>
+          <a href="#proposito">Propósito</a>
+          <a href="#acciones">Acciones</a>
+          <a href="#participa">Participa</a>
+        </nav>
+        <div class="footer-links">
+          <h4>Información legal</h4>
+          <a href="privacidad.html" target="_self">Política de privacidad</a>
+          <a href="https://cdn.www.gob.pe/uploads/document/file/272360/Ley%20N%C2%BA%2029733.pdf.pdf?v=1618338779" target="_blank" rel="noopener noreferrer">Ley N.º 29733 (PDF) ↗</a>
+          <a href="https://www.fao.org/platform-food-loss-waste/es" target="_blank" rel="noopener noreferrer">Recursos FAO ↗</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
